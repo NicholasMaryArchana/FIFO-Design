@@ -1,0 +1,1 @@
+/home/vlsi20/fifo/fifo_pad.io

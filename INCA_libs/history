@@ -1,0 +1,5 @@
+//
+// File created by:  irun
+// Do not modify this file
+
+s1::(01Jul2026:10:30:12):( irun fifo.v fifo_tb.v -access +rwc -gui -coverage all )
